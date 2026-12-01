@@ -29,7 +29,7 @@ def run_worker(request, hook=None):
     # that shared process to avoid native extension/interpreter lifetime bugs.
     executable = sys.executable if Path(sys.executable).name.startswith("python") else shutil.which("python3")
     if not executable:
-        raise ValueError("A system Python 3.10+ executable is required.")
+        raise ValueError("A system Python 3.11+ executable is required.")
     worker = Path(__file__).with_name("worker.py")
     process = subprocess.Popen([executable, str(worker)], stdin=subprocess.PIPE,
                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,

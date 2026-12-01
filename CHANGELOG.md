@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Update bundled yt-dlp to 2026.11.23.
+- Require system Python 3.11 or later; Python 3.10 is no longer supported.
+
 ## 0.4.0
 
 Initial public release preparation:

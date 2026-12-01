@@ -3,7 +3,7 @@
 ## Requirements
 
 - Kodi 20 Nexus or later on Linux. CoreELEC 20.5 Nexus has been tested.
-- System Python 3.10 or later, available as `python3` on PATH.
+- System Python 3.11 or later, available as `python3` on PATH.
 - InputStream Adaptive 20.3.18 or later, installed and enabled in Kodi.
 - An FFmpeg executable. On CoreELEC, install **FFmpeg Tools** from the CoreELEC
   add-on repository; CDA Client detects its standard add-on location.
