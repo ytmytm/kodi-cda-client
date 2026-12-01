@@ -3,7 +3,7 @@
 <img src="plugin.video.cda.client/icon.png" width="128" height="128" alt="CDA Client icon">
 
 An independent video add-on for Kodi 20 Nexus or later on Linux, using a system
-Python 3.10+ executable (`python3` on PATH).
+Python 3.11+ executable (`python3` on PATH).
 Search CDA, inspect video metadata, play videos and keep downloaded files in
 a readable library layout. This project is not affiliated with CDA.
 
@@ -81,7 +81,7 @@ and user-confirmed library naming, regardless of this setting.
 ## Build from source
 
 End users can install the release ZIP without building. Developers need Linux,
-Python 3.10+ and FFmpeg with `libx264` and AAC encoders for the integration tests:
+Python 3.11+ and FFmpeg with `libx264` and AAC encoders for the integration tests:
 
 ```sh
 python3 -m venv .venv
@@ -104,7 +104,7 @@ In Kodi, allow installation from unknown sources, choose **Add-ons → Install
 from zip file**, and select the generated ZIP. The add-on appears under
 **Video add-ons → CDA Client**.
 
-GitHub Actions runs tests on Python 3.10, 3.11 and 3.13, validates the built ZIP,
+GitHub Actions runs tests on Python 3.11 and 3.13, validates the built ZIP,
 and uploads a build artifact for branch pushes and pull requests. A pushed tag
 matching `addon.xml` (for example `v0.4.0`) additionally publishes a GitHub Release
 with the installable ZIP and checksum. See [the release guide](docs/RELEASING.md)

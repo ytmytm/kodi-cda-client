@@ -84,7 +84,7 @@ def launch(jobs, url, root, keep, ffmpeg, require_mount=False):
     (job / "request.json").write_text(json.dumps(request))
     executable = sys.executable if Path(sys.executable).name.startswith("python") else shutil.which("python3")
     if not executable:
-        raise ValueError("A system Python 3.10+ executable is required.")
+        raise ValueError("A system Python 3.11+ executable is required.")
     with (job / "worker.log").open("wb") as log:
         process = subprocess.Popen([executable, str(Path(__file__).with_name("streaming_worker.py")), str(job)],
                                    stdout=subprocess.DEVNULL, stderr=log, start_new_session=True)

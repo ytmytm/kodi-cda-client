@@ -319,8 +319,8 @@ msgid "The network filesystem is not mounted. Download stopped."
 msgstr "Zasób sieciowy nie jest zamontowany. Pobieranie zostało zatrzymane."
 
 msgctxt "#30172"
-msgid "A system Python 3.10+ executable is required."
-msgstr "Wymagany jest systemowy interpreter Python 3.10 lub nowszy."
+msgid "A system Python 3.11+ executable is required."
+msgstr "Wymagany jest systemowy interpreter Python 3.11 lub nowszy."
 
 msgctxt "#30173"
 msgid "The yt-dlp worker exited unexpectedly."

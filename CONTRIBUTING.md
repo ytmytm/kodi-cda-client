@@ -6,7 +6,7 @@ problem and avoid committing device-specific configuration.
 
 ## Development setup
 
-Use Linux with Python 3.10 or later and FFmpeg with `libx264` and AAC encoders:
+Use Linux with Python 3.11 or later and FFmpeg with `libx264` and AAC encoders:
 
 ```sh
 python3 -m venv .venv

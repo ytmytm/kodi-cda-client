@@ -319,7 +319,7 @@ msgid "The network filesystem is not mounted. Download stopped."
 msgstr ""
 
 msgctxt "#30172"
-msgid "A system Python 3.10+ executable is required."
+msgid "A system Python 3.11+ executable is required."
 msgstr ""
 
 msgctxt "#30173"

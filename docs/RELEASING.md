@@ -27,7 +27,7 @@ policy must allow Actions and release creation with `contents: write`.
 
 ## CI behavior
 
-- Branch pushes and pull requests run offline tests on Python 3.10, 3.11 and 3.13
+- Branch pushes and pull requests run offline tests on Python 3.11 and 3.13
   with FFmpeg on Ubuntu. They then build and validate the installable ZIP.
 - The workflow's **installable-addon** artifact contains the ZIP and its checksum.
   It is a CI download, not a published GitHub Release.
