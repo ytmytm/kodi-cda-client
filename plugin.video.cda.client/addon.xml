@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.cda.client" name="CDA Client" version="0.4.0" provider-name="CDA Client contributors">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+    <import addon="inputstream.adaptive" version="20.3.18" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="addon.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Search, play and save videos from CDA</summary>
+    <summary lang="pl_PL">Wyszukuj, przeglądaj, odtwarzaj i zapisuj materiały z CDA</summary>
+    <description lang="en_GB">An independent CDA video client with search, playback and persistent downloads. Not affiliated with CDA.</description>
+    <description lang="pl_PL">Niezależny klient wideo CDA z przeglądaniem, historią wyszukiwania, odtwarzaniem i zachowywaniem pobranych materiałów. Dodatek nie jest powiązany z CDA.</description>
+    <platform>linux</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

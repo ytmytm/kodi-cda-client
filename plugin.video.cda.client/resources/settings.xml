@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings version="1">
+  <section id="plugin.video.cda.client">
+    <category id="storage" label="30000">
+      <group id="1">
+        <setting id="download_dir" type="path" label="30001" help="30004">
+          <level>0</level>
+          <default></default>
+          <constraints><allowempty>true</allowempty><writable>true</writable><sources><source>local</source></sources></constraints>
+          <control type="button" format="path"><heading>30001</heading></control>
+        </setting>
+        <setting id="keep_downloads" type="boolean" label="30002" help="30005">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle" />
+        </setting>
+        <setting id="require_mount" type="boolean" label="30003">
+          <level>2</level>
+          <default>false</default>
+          <control type="toggle" />
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

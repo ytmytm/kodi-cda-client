@@ -1,0 +1,364 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CDA Client\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#30000"
+msgid "Storage"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Download directory"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Keep downloaded videos"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Require download directory to be a mounted filesystem"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Videos are buffered here during playback and saved as MP4 when downloading finishes. Choose a local directory or a mounted network share."
+msgstr ""
+
+msgctxt "#30005"
+msgid "Enabled: finish saving even after playback stops and reuse saved copies. Disabled: cancel and remove the temporary buffer when playback stops. Previously saved videos are kept."
+msgstr ""
+
+msgctxt "#30100"
+msgid "Search CDA"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Browse CDA"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Featured videos"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Latest videos"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Top rated this month"
+msgstr ""
+
+msgctxt "#30105"
+msgid "Search history"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Clear search history"
+msgstr ""
+
+msgctxt "#30107"
+msgid "No search history yet."
+msgstr ""
+
+msgctxt "#30108"
+msgid "Could not save search history."
+msgstr ""
+
+msgctxt "#30109"
+msgid "Open CDA video URL"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Saved videos"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Video details"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Download and keep..."
+msgstr ""
+
+msgctxt "#30114"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#30115"
+msgid "No videos found."
+msgstr ""
+
+msgctxt "#30116"
+msgid "Unknown"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Uploader: {value}"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Duration: {value} seconds"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Upload date: {value}"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Upload dates are not release dates."
+msgstr ""
+
+msgctxt "#30121"
+msgid "CDA video details"
+msgstr ""
+
+msgctxt "#30122"
+msgid "CDA video URL"
+msgstr ""
+
+msgctxt "#30123"
+msgid "CDA video"
+msgstr ""
+
+msgctxt "#30124"
+msgid "Save as"
+msgstr ""
+
+msgctxt "#30125"
+msgid "Movie (confirmed title and year)"
+msgstr ""
+
+msgctxt "#30126"
+msgid "TV episode (confirmed series, season and episode)"
+msgstr ""
+
+msgctxt "#30127"
+msgid "Other video (original title)"
+msgstr ""
+
+msgctxt "#30128"
+msgid "Series title"
+msgstr ""
+
+msgctxt "#30129"
+msgid "Video title"
+msgstr ""
+
+msgctxt "#30130"
+msgid "Confirmed release year"
+msgstr ""
+
+msgctxt "#30131"
+msgid "Confirmed season number (0 for specials)"
+msgstr ""
+
+msgctxt "#30132"
+msgid "Confirmed episode number"
+msgstr ""
+
+msgctxt "#30133"
+msgid "Download and keep"
+msgstr ""
+
+msgctxt "#30134"
+msgid "Preparing download..."
+msgstr ""
+
+msgctxt "#30135"
+msgid "Download complete: {title}"
+msgstr ""
+
+msgctxt "#30136"
+msgid "Preparing local playback buffer..."
+msgstr ""
+
+msgctxt "#30137"
+msgid "Playback preparation cancelled."
+msgstr ""
+
+msgctxt "#30138"
+msgid "Could not download the video."
+msgstr ""
+
+msgctxt "#30139"
+msgid "The video downloader did not prepare a playback buffer."
+msgstr ""
+
+msgctxt "#30140"
+msgid "Reading video information..."
+msgstr ""
+
+msgctxt "#30141"
+msgid "Buffering: {seconds:.1f} / 6 seconds ready\nPlayback will start automatically; downloading continues in the background."
+msgstr ""
+
+msgctxt "#30142"
+msgid "Download cancelled. Partial files are kept for resuming."
+msgstr ""
+
+msgctxt "#30143"
+msgid "Install FFmpeg Tools from your system's add-on repository before downloading."
+msgstr ""
+
+msgctxt "#30144"
+msgid "Unknown plugin action."
+msgstr ""
+
+msgctxt "#30145"
+msgid "Download failed. Play the video again to retry."
+msgstr ""
+
+msgctxt "#30146"
+msgid "Downloading local copy..."
+msgstr ""
+
+msgctxt "#30147"
+msgid "~{minutes:02d}:{seconds:02d} remaining"
+msgstr ""
+
+msgctxt "#30148"
+msgid "Estimating time remaining..."
+msgstr ""
+
+msgctxt "#30149"
+msgid "Finishing the saved MP4..."
+msgstr ""
+
+msgctxt "#30150"
+msgid "Combining video and audio...\nDownload complete. Preparing the local file; time remaining unknown."
+msgstr ""
+
+msgctxt "#30151"
+msgid "Finalizing the local file...\nTime remaining unknown."
+msgstr ""
+
+msgctxt "#30152"
+msgid "Local copy ready."
+msgstr ""
+
+msgctxt "#30153"
+msgid "Preparing download...\nReading video information. Estimating time remaining..."
+msgstr ""
+
+msgctxt "#30154"
+msgid " / size unknown"
+msgstr ""
+
+msgctxt "#30155"
+msgid "calculating speed..."
+msgstr ""
+
+msgctxt "#30156"
+msgid "Downloading — track {track}/{tracks}\n{amount} | {rate}\n{remaining}"
+msgstr ""
+
+msgctxt "#30157"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#30158"
+msgid "TV Shows"
+msgstr ""
+
+msgctxt "#30159"
+msgid "Other"
+msgstr ""
+
+msgctxt "#30160"
+msgid "Details: {error}"
+msgstr ""
+
+msgctxt "#30161"
+msgid "Please enter a CDA video URL."
+msgstr ""
+
+msgctxt "#30162"
+msgid "A search query and a positive page number are required."
+msgstr ""
+
+msgctxt "#30163"
+msgid "Invalid browse category or page number."
+msgstr ""
+
+msgctxt "#30164"
+msgid "CDA returned an unrecognized search page. Try again later."
+msgstr ""
+
+msgctxt "#30165"
+msgid "A non-empty title is required."
+msgstr ""
+
+msgctxt "#30166"
+msgid "Enter the confirmed four-digit release year."
+msgstr ""
+
+msgctxt "#30167"
+msgid "Enter a season (0 or higher) and an episode (1 or higher)."
+msgstr ""
+
+msgctxt "#30168"
+msgid "Invalid video type or CDA video ID."
+msgstr ""
+
+msgctxt "#30169"
+msgid "Select an absolute local path or a mounted network share in Settings."
+msgstr ""
+
+msgctxt "#30170"
+msgid "The download directory is unavailable."
+msgstr ""
+
+msgctxt "#30171"
+msgid "The network filesystem is not mounted. Download stopped."
+msgstr ""
+
+msgctxt "#30172"
+msgid "A system Python 3.10+ executable is required."
+msgstr ""
+
+msgctxt "#30173"
+msgid "The yt-dlp worker exited unexpectedly."
+msgstr ""
+
+msgctxt "#30174"
+msgid "The yt-dlp worker returned no result."
+msgstr ""
+
+msgctxt "#30175"
+msgid "This destination already contains a video. Choose another name."
+msgstr ""
+
+msgctxt "#30176"
+msgid "A download of this video is already running with different storage settings."
+msgstr ""
+
+msgctxt "#30177"
+msgid "An existing video without matching source metadata occupies this name."
+msgstr ""
+
+msgctxt "#30178"
+msgid "Could not prepare the initial video buffer within two minutes."
+msgstr ""
+
+msgctxt "#30179"
+msgid "CDA download failed. Try playing the video again."
+msgstr ""
+
+msgctxt "#30180"
+msgid "The local video buffer is incomplete."
+msgstr ""
+
+msgctxt "#30181"
+msgid "CDA stopped sending data before the video finished. Play again to retry."
+msgstr ""
+
+msgctxt "#30182"
+msgid "Could not finish saving the local MP4."
+msgstr ""
+

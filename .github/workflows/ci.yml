@@ -1,0 +1,107 @@
+name: Test, build and release
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.11', '3.13']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install FFmpeg and Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install -r requirements-dev.txt
+      - name: Run offline unit and media integration tests
+        run: python -m unittest discover -s tests -v
+
+  build:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Build and verify the installable ZIP
+        run: |
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            python scripts/build.py --tag "$GITHUB_REF_NAME"
+            python scripts/check_package.py dist/*.zip --tag "$GITHUB_REF_NAME"
+          else
+            python scripts/build.py
+            python scripts/check_package.py dist/*.zip
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: installable-addon
+          path: |
+            dist/*.zip
+            dist/*.zip.sha256
+          if-no-files-found: error
+          retention-days: 14
+
+  release:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: installable-addon
+          path: dist
+          digest-mismatch: error
+      - name: Verify the transferred release checksum
+        working-directory: dist
+        run: sha256sum --check *.zip.sha256
+      - name: Publish the tested release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          cat > "$RUNNER_TEMP/release-notes.md" <<EOF
+          Download the **plugin.video.cda.client-*.zip** asset below and install it through Kodi's **Install from zip file** menu. GitHub's automatic source archives are not installable add-on packages.
+
+          [Installation and requirements](https://github.com/${GH_REPO}/blob/${RELEASE_TAG}/docs/INSTALL.md)
+
+          A SHA-256 checksum is attached alongside the ZIP. Existing Kodi settings and saved videos are preserved when updating.
+          EOF
+          gh release create "$RELEASE_TAG" dist/*.zip dist/*.zip.sha256 \
+            --verify-tag --draft --title "CDA Client ${RELEASE_TAG}" \
+            --notes-file "$RUNNER_TEMP/release-notes.md" --generate-notes
+          gh release edit "$RELEASE_TAG" --draft=false
