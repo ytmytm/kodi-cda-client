@@ -106,7 +106,7 @@ from zip file**, and select the generated ZIP. The add-on appears under
 
 GitHub Actions runs tests on Python 3.11 and 3.13, validates the built ZIP,
 and uploads a build artifact for branch pushes and pull requests. A pushed tag
-matching `addon.xml` (for example `v0.4.0`) additionally publishes a GitHub Release
+matching `addon.xml` (for example `v0.4.1`) additionally publishes a GitHub Release
 with the installable ZIP and checksum. See [the release guide](docs/RELEASING.md)
 before pushing a version tag.
 

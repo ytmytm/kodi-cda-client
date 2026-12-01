@@ -13,7 +13,7 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python scripts/build.py
-.venv/bin/python scripts/check_package.py dist/plugin.video.cda.client-0.4.0.zip
+.venv/bin/python scripts/check_package.py dist/plugin.video.cda.client-0.4.1.zip
 ```
 
 Use the version from `addon.xml` in the last command. CI runs the same test and

@@ -48,8 +48,8 @@ updates for Actions and the pinned yt-dlp Python dependency.
    python3 -m venv .venv
    .venv/bin/python -m pip install -r requirements-dev.txt
    .venv/bin/python -m unittest discover -s tests -v
-   .venv/bin/python scripts/build.py --tag v0.4.0
-   .venv/bin/python scripts/check_package.py dist/plugin.video.cda.client-0.4.0.zip --tag v0.4.0
+   .venv/bin/python scripts/build.py --tag v0.4.1
+   .venv/bin/python scripts/check_package.py dist/plugin.video.cda.client-0.4.1.zip --tag v0.4.1
    ```
 
    Substitute the new version in the last two commands. Local HLS integration
@@ -58,8 +58,8 @@ updates for Actions and the pinned yt-dlp Python dependency.
 5. Create and push a matching annotated tag:
 
    ```sh
-   git tag -a v0.4.0 -m "CDA Client 0.4.0"
-   git push origin v0.4.0
+   git tag -a v0.4.1 -m "CDA Client 0.4.1"
+   git push origin v0.4.1
    ```
 
 The tag workflow tests the tagged commit, checks the tag/manifest version match,
