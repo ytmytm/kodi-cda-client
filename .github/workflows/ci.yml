@@ -34,6 +34,12 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - name: Install FFmpeg and Python dependencies
         run: |
+          # Avoid slow regional EC2 mirrors on some hosted runners.
+          for apt_source in /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list; do
+            if [ -f "$apt_source" ]; then
+              sudo sed -i -E 's|https?://[^/]*ec2\.archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$apt_source"
+            fi
+          done
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg
           python -m pip install -r requirements-dev.txt
