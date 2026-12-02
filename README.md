@@ -15,6 +15,16 @@ See the [installation guide](docs/INSTALL.md) for requirements, CoreELEC setup,
 network storage, updates and troubleshooting. See [CHANGELOG.md](CHANGELOG.md)
 for release changes and [releasing](docs/RELEASING.md) for GitHub publication.
 
+## Screenshots
+
+Polish interface in Kodi's Estuary skin. Click an image to view it at full resolution.
+
+| Main menu | Browse CDA |
+| --- | --- |
+| [<img src="docs/screenshots/home.png" width="420" alt="CDA Client main menu in Polish">](docs/screenshots/home.png) | [<img src="docs/screenshots/browse.png" width="420" alt="Featured, latest and monthly top-rated CDA categories">](docs/screenshots/browse.png) |
+| **Video list and metadata** | **Storage settings** |
+| [<img src="docs/screenshots/featured.png" width="420" alt="CDA video list with a thumbnail, description and durations">](docs/screenshots/featured.png) | [<img src="docs/screenshots/settings.png" width="420" alt="Download directory, retention and mounted filesystem settings">](docs/screenshots/settings.png) |
+
 ## Features
 
 - Search with thumbnails, durations, descriptions, Premium labels and pagination.
